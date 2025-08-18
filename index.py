@@ -38,3 +38,11 @@ def find_record(service =None , username =None) :
             found = True 
         if not found : 
             print('not found')    
+# =========================
+# این بخش اجرا میشه وقتی فایل رو run می‌کنی
+if __name__ == "__main__":
+    add_record("gmail", "ahmad", "1234")
+    add_record("github", "reza", "abcd")
+    
+    print("\n📌 لیست رکوردها:")
+    list_records()            
